@@ -17,8 +17,8 @@
 ]>
 <ISBNRangeMessage>
   <MessageSource>International ISBN Agency</MessageSource>
-  <MessageSerialNumber>ef6d6e0d-1583-403d-879c-baa09f66cc1e</MessageSerialNumber>
-  <MessageDate>Tue, 8 Dec 2026 10:48:59 UTC</MessageDate>
+  <MessageSerialNumber>7ed24969-7e11-4ece-b7e1-882b731d76ff</MessageSerialNumber>
+  <MessageDate>Tue, 8 Dec 2026 22:06:42 UTC</MessageDate>
   <EAN.UCCPrefixes>
     <EAN.UCC>
       <Prefix>978</Prefix>
@@ -9303,8 +9303,12 @@
           <Length>3</Length>
         </Rule>
         <Rule>
-          <Range>0350000-1399999</Range>
+          <Range>0350000-1199999</Range>
           <Length>0</Length>
+        </Rule>
+        <Rule>
+          <Range>1200000-1399999</Range>
+          <Length>4</Length>
         </Rule>
         <Rule>
           <Range>1400000-1599999</Range>
@@ -9351,8 +9355,12 @@
           <Length>5</Length>
         </Rule>
         <Rule>
-          <Range>9100000-9449999</Range>
+          <Range>9100000-9399999</Range>
           <Length>0</Length>
+        </Rule>
+        <Rule>
+          <Range>9400000-9449999</Range>
+          <Length>5</Length>
         </Rule>
         <Rule>
           <Range>9450000-9499999</Range>
@@ -9363,8 +9371,12 @@
           <Length>6</Length>
         </Rule>
         <Rule>
-          <Range>9700000-9819999</Range>
+          <Range>9700000-9789999</Range>
           <Length>0</Length>
+        </Rule>
+        <Rule>
+          <Range>9790000-9819999</Range>
+          <Length>7</Length>
         </Rule>
         <Rule>
           <Range>9820000-9849999</Range>
