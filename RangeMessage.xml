@@ -17,8 +17,8 @@
 ]>
 <ISBNRangeMessage>
   <MessageSource>International ISBN Agency</MessageSource>
-  <MessageSerialNumber>5afc8bc3-f043-4403-ae65-eba504cdb2a5</MessageSerialNumber>
-  <MessageDate>Thu, 10 Dec 2026 09:59:47 UTC</MessageDate>
+  <MessageSerialNumber>aac9307a-8919-45a5-b6fe-9111e1f4bc59</MessageSerialNumber>
+  <MessageDate>Fri, 11 Dec 2026 03:16:29 UTC</MessageDate>
   <EAN.UCCPrefixes>
     <EAN.UCC>
       <Prefix>978</Prefix>
@@ -6535,19 +6535,19 @@
       <Agency>Algeria</Agency>
       <Rules>
         <Rule>
-          <Range>0000000-1999999</Range>
+          <Range>0000000-2499999</Range>
           <Length>2</Length>
         </Rule>
         <Rule>
-          <Range>2000000-4999999</Range>
+          <Range>2500000-4999999</Range>
           <Length>0</Length>
         </Rule>
         <Rule>
-          <Range>5000000-7499999</Range>
+          <Range>5000000-8249999</Range>
           <Length>3</Length>
         </Rule>
         <Rule>
-          <Range>7500000-9299999</Range>
+          <Range>8250000-9299999</Range>
           <Length>0</Length>
         </Rule>
         <Rule>
